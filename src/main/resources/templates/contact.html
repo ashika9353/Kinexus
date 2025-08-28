@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" th:replace="~{base::parent(~{::#content},~{::title},~{::script})}">
+<head>
+  <title>Contact Page</title>
+  <!-- Tailwind CSS Link -->
+  <script src="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.js"></script>
+</head>
+<body class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white dark:bg-gradient-to-r dark:from-gray-800 dark:via-gray-700 dark:to-gray-600 dark:text-gray-100">
+  <div id="content" class="max-w-6xl mx-auto text-center py-20 px-6">
+    <!-- Title -->
+    <h1 class="text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-cyan-500 mb-6">
+      Get in Touch with Us
+    </h1>
+    
+    <!-- Description Text -->
+    <p class="mt-4 text-lg sm:text-xl md:text-2xl text-gray-800 dark:text-gray-300 font-light">
+      We are here to help you! Whether you have a question, need assistance, or simply want to connect, don’t hesitate to reach out. Our team is just an email or phone call away.
+    </p>
+
+    <!-- Contact Info Section -->
+    <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+      <!-- Email Contact -->
+      <div class="p-8 bg-white dark:bg-gray-800 rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300">
+        <div class="flex items-center justify-center mb-6">
+          <svg class="w-16 h-16 text-blue-500 dark:text-blue-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7 7 7-7"></path>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100">Email</h3>
+        <p class="mt-4 text-gray-600 dark:text-gray-300">For any inquiries or support, you can email us at <a href="mailto:support@kinexus.com" class="text-blue-500 hover:underline">support@kinexus.com</a>.</p>
+      </div>
+
+      <!-- Phone Contact -->
+      <div class="p-8 bg-white dark:bg-gray-800 rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300">
+        <div class="flex items-center justify-center mb-6">
+          <svg class="w-16 h-16 text-green-500 dark:text-green-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11V7a4 4 0 00-4-4H4a4 4 0 00-4 4v10a4 4 0 004 4h7a4 4 0 004-4v-4"></path>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100">Phone</h3>
+        <p class="mt-4 text-gray-600 dark:text-gray-300">Give us a call at <span class="text-blue-500">+1-800-123-4567</span> for quick support or general inquiries.</p>
+      </div>
+
+      <!-- Office Location -->
+      <div class="p-8 bg-white dark:bg-gray-800 rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300">
+        <div class="flex items-center justify-center mb-6">
+          <svg class="w-16 h-16 text-yellow-500 dark:text-yellow-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3l14 14-1.5 1.5-14-14 1.5-1.5z"></path>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100">Office Location</h3>
+        <p class="mt-4 text-gray-600 dark:text-gray-300">Visit us at <br><span class="text-blue-500">Canara Engineering College</span></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+      console.log("Contact page loaded!");
+  </script>
+</body>
+</html>

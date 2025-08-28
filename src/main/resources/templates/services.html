@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" th:replace="~{base::parent(~{::#content},~{::title},~{})}">
+<head>
+    <title>Services Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900">
+    <!-- Main Content -->
+    <section id="content" class="p-8 mt-20 max-w-7xl mx-auto">
+        <!-- Page Header -->
+        <div class="text-center mb-10">
+            <h1 class="text-5xl font-extrabold text-gray-900 dark:text-white mb-4">
+                Welcome to Our Services
+            </h1>
+            <p class="text-xl text-gray-700 dark:text-gray-300">
+                Discover the features that make managing your contacts seamless and efficient.
+            </p>
+        </div>
+
+        <!-- Services Section -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Service 1 -->
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                <h3 class="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-3">Contact Storage</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                    Securely store and manage all your contacts in one place. Keep your data organized and accessible.
+                </p>
+            </div>
+            
+            <!-- Service 2 -->
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                <h3 class="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-3">Quick Search</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                    Easily locate any contact with our powerful search tools by name, email, or phone number.
+                </p>
+            </div>
+            
+            <!-- Service 3 -->
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                <h3 class="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-3">Contact Syncing</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                    Sync your contacts across multiple devices to access them anytime, anywhere.
+                </p>
+            </div>
+            
+            <!-- Service 4 -->
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                <h3 class="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-3">Categorization</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                    Group your contacts into categories for better organization and quicker access.
+                </p>
+            </div>
+            
+            <!-- Service 5 -->
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                <h3 class="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-3">Import & Export</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                    Import contacts from files or export them with ease to use in other platforms.
+                </p>
+            </div>
+            
+            <!-- Service 6 -->
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                <h3 class="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-3">Data Security</h3>
+                <p class="text-gray-600 dark:text-gray-300">
+                    Rest assured with advanced encryption and secure access to your contact data.
+                </p>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="mt-12 text-center">
+            <a href="/register" class="inline-block px-8 py-3 bg-blue-600 dark:bg-blue-800 text-white font-semibold text-lg rounded-lg hover:bg-blue-700 dark:hover:bg-blue-900 transition duration-200">
+                Get Started Now
+            </a>
+        </div>
+    </section>
+</body>
+</html>

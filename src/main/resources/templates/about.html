@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" th:replace="~{base::parent(~{::#content},~{::title},~{::script})}">
+<head>
+  <title>About Page</title>
+  <!-- Tailwind CSS Link -->
+  <script src="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.js"></script>
+</head>
+<body class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white dark:bg-gradient-to-r dark:from-gray-800 dark:via-gray-700 dark:to-gray-600 dark:text-gray-100">
+  <div id="content" class="max-w-4xl mx-auto text-center py-20 px-6">
+    <!-- Title -->
+    <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-cyan-500">
+      About Kinexus
+    </h1>
+    
+    <!-- Description Text -->
+    <p class="mt-8 text-lg sm:text-xl md:text-2xl text-gray-800 dark:text-gray-300 font-light">
+      Kinexus is a powerful platform designed to streamline contact management. With our easy-to-use interface, users can manage and organize their personal and professional connections effortlessly.
+    </p>
+    
+    <p class="mt-6 text-lg sm:text-xl text-gray-800 dark:text-gray-200 font-light">
+      Our mission is simple: to provide a seamless and efficient experience for managing contacts in the cloud. Whether for business or personal use, Kinexus helps you keep your connections organized.
+    </p>
+    
+    <p class="mt-6 text-lg sm:text-xl text-gray-800 dark:text-gray-200 font-light">
+      With Kinexus, you can access your contacts anytime, anywhere, and take control of your network. Our platform offers an intuitive system designed to improve your productivity and ensure you never miss an important connection again.
+    </p>
+
+    <!-- Key Features Section -->
+    <div class="mt-12">
+      <h2 class="text-3xl sm:text-4xl font-semibold text-gray-900 dark:text-gray-100">
+        Key Features
+      </h2>
+      <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-8">
+        <!-- Feature 1 -->
+        <div class="p-6 bg-white dark:bg-gray-800 rounded-lg shadow-lg text-center">
+          <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100">Cloud-Based Access</h3>
+          <p class="mt-4 text-gray-600 dark:text-gray-300">Manage your contacts anywhere, anytime with Kinexus' cloud-based platform, making it easy to stay connected across devices.</p>
+        </div>
+        <!-- Feature 2 -->
+        <div class="p-6 bg-white dark:bg-gray-800 rounded-lg shadow-lg text-center">
+          <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100">Seamless Sync</h3>
+          <p class="mt-4 text-gray-600 dark:text-gray-300">Automatically sync your contacts

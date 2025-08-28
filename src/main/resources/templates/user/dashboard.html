@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" th:replace="~{base::parent(~{::#content},~{::title},~{})}">
+<head>
+    <title>Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900">
+    <!-- Main Content -->
+    <section id="content" class="p-8 mt-20 max-w-7xl mx-auto">
+        <!-- Page Header -->
+        <div class="text-center mb-10">
+            <h1 class="text-5xl font-extrabold text-gray-900 dark:text-white mb-4">
+                Welcome to Your Dashboard
+            </h1>
+            <p class="text-xl text-gray-700 dark:text-gray-300">
+                Manage your contacts and explore the features tailored for you.
+            </p>
+        </div>
+
+        <!-- Dashboard Section -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Quick Links -->
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                <h3 class="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-3">Quick Links</h3>
+                <ul class="text-gray-600 dark:text-gray-300 space-y-3">
+                    <li><a href="/user/contacts" class="hover:underline">View Contacts</a></li>
+                    <li><a href="/user/contacts/add" class="hover:underline">Add New Contact</a></li>
+                    <li><a href="/user/profile" class="hover:underline">Profile</a></li>
+                </ul>
+            </div>
+
+            <!-- Help & Support -->
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                <h3 class="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-3">Help & Support</h3>
+                <p class="text-gray-600 dark:text-gray-300 mt-2">Access guides and FAQs to make the most of the platform.</p>
+            </div>
+
+            <!-- Upcoming Features -->
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                <h3 class="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-3">Upcoming Features</h3>
+                <p class="text-gray-600 dark:text-gray-300 mt-2">Stay tuned for exciting updates coming soon!</p>
+            </div>
+
+            <!-- Notifications -->
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                <h3 class="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-3">Notifications</h3>
+                <p class="text-gray-600 dark:text-gray-300 mt-2">Stay up-to-date with the latest updates and alerts.</p>
+            </div>
+
+            <!-- Settings -->
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                <h3 class="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-3">Settings</h3>
+                <p class="text-gray-600 dark:text-gray-300 mt-2">Customize your account preferences and settings.</p>
+            </div>
+
+            <!-- Account Overview -->
+            <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                <h3 class="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-3">Account Overview</h3>
+                <p class="text-gray-600 dark:text-gray-300 mt-2">Get a snapshot of your account activity and usage.</p>
+            </div>
+        </div>
+
+        <!-- Footer Tip -->
+        <div class="text-center mt-16">
+            <p class="text-gray-500 dark:text-gray-400">Use the sidebar to navigate through your options.</p>
+        </div>
+    </section>
+</body>
+</html>
