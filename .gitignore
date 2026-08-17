@@ -31,7 +31,6 @@ build/
 
 ### VS Code ###
 .vscode/
-node_modules/
 
 # Environment & secrets
 application-local.properties
